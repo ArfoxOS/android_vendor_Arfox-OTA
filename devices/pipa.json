@@ -1,0 +1,17 @@
+[
+  {
+    "datetime": 1798824346,
+    "files": [
+      {
+        "filename": "ArfoxOS-3.0-20270101-pipa.zip",
+        "url": "https://github.com/ArfoxOS/android_device_xiaomi_pipa/releases/download/3.0-20270101/ArfoxOS-3.0-20270101-pipa.zip",
+        "sha256": "5a25fadd56937595ff6d9634f704fee684417b3c03a310bb8982b13c269b0d55",
+        "size": 1313691709,
+        "os_sdk_level": 37
+      }
+    ],
+    "type": "RELEASE",
+    "version": "3.0-20270101-pipa",
+    "maintainer": "DylanAkp"
+  }
+]
